@@ -275,11 +275,14 @@ Possible improvements include:
 
 ---
 
-## 👤 Author
+## 👤 Authors
 
-**<Bfiquet>**
+-**Bfiquet** (developper) ([GitHub](https://github.com/Bfiquet))
+
+-**Lumeris4** (developper) ([GitHub](https://github.com/Lumeris4))
+
+---
 
 Project developed as part of a Machine Learning / Data Science curriculum.
 
----
 
